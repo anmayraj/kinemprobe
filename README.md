@@ -78,4 +78,4 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_O
 
 ## Author
 
-Anmay Raj — Independent Researcher, Department of Physics, Begusarai, Bihar, India (`anmayraj20@gmail.com`, ORCID: [0009-0002-2678-7967](https://orcid.org/0009-0002-2678-7967)).
+Anmay Raj — Independent Researcher, Begusarai, Bihar, India (`anmayraj20@gmail.com`, ORCID: [0009-0002-2678-7967](https://orcid.org/0009-0002-2678-7967)).
