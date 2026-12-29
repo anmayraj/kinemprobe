@@ -14,7 +14,7 @@ authors:
     corresponding: true
     affiliation: 1
 affiliations:
-  - name: Independent Researcher, Department of Physics, Begusarai, Bihar, India
+  - name: Independent Researcher, Begusarai, Bihar, India
     index: 1
 date: 29 December 2026
 bibliography: paper.bib
