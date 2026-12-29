@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinemprobe"
+version = "0.1.0"
+description = "Percolation mapping, multi-algorithm benchmarking, featureless null testing, and empirical CMD validation for Galactic velocity-space moving-group recovery."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Anmay Raj", email = "anmayraj20@gmail.com" },
+]
+requires-python = ">=3.10"
+keywords = [
+  "astrophysics",
+  "gaia",
+  "moving-groups",
+  "clustering",
+  "dbscan",
+  "hdbscan",
+  "percolation",
+  "null-models",
+  "galactic-kinematics",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "scipy>=1.11",
+  "scikit-learn>=1.5",
+  "astropy>=6.0",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+kinemprobe = "kinemprobe.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/anmayraj/kinemprobe"
+Repository = "https://github.com/anmayraj/kinemprobe"
+Issues = "https://github.com/anmayraj/kinemprobe/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
